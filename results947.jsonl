@@ -1,0 +1,30 @@
+{"K": 2, "mode": "defect", "L": 2, "obj": 1.0, "density": 0.5, "status": 0, "seconds": 0.01, "system": [[2, 0]]}
+{"K": 2, "mode": "coverage", "L": 2, "obj": -1.0, "density": -0.5, "status": 0, "seconds": 0.01, "system": [[2, 0]]}
+{"K": 2, "mode": "excess", "L": 2, "obj": null, "density": null, "status": 2, "seconds": 0.0, "system": []}
+{"K": 3, "mode": "defect", "L": 6, "obj": 3.0, "density": 0.5, "status": 0, "seconds": 0.01, "system": [[2, 0]]}
+{"K": 3, "mode": "coverage", "L": 6, "obj": -4.0, "density": -0.6666666666666666, "status": 0, "seconds": 0.0, "system": [[2, 0], [3, 0]]}
+{"K": 3, "mode": "excess", "L": 6, "obj": null, "density": null, "status": 2, "seconds": 0.07, "system": []}
+{"K": 4, "mode": "defect", "L": 12, "obj": 3.0, "density": 0.25, "status": 0, "seconds": 0.02, "system": [[2, 0], [4, 3]]}
+{"K": 4, "mode": "coverage", "L": 12, "obj": -10.0, "density": -0.8333333333333334, "status": 0, "seconds": 0.0, "system": [[2, 0], [3, 0], [4, 1]]}
+{"K": 4, "mode": "excess", "L": 12, "obj": null, "density": null, "status": 2, "seconds": 0.01, "system": []}
+{"K": 5, "mode": "defect", "L": 60, "obj": 15.0, "density": 0.25, "status": 0, "seconds": 0.4, "system": [[2, 0], [4, 1]]}
+{"K": 5, "mode": "coverage", "L": 60, "obj": -52.0, "density": -0.8666666666666667, "status": 0, "seconds": 0.09, "system": [[2, 0], [3, 0], [4, 3], [5, 4]]}
+{"K": 5, "mode": "excess", "L": 60, "obj": null, "density": null, "status": 2, "seconds": 0.0, "system": []}
+{"K": 6, "mode": "defect", "L": 60, "obj": 14.99999999999999, "density": 0.24999999999999983, "status": 0, "seconds": 2.29, "system": [[2, 0], [4, 1], [6, 1]]}
+{"K": 6, "mode": "coverage", "L": 60, "obj": -56.0, "density": -0.9333333333333333, "status": 0, "seconds": 0.18, "system": [[2, 0], [3, 0], [4, 1], [5, 4], [6, 5]]}
+{"K": 6, "mode": "excess", "L": 60, "obj": null, "density": null, "status": 2, "seconds": 0.01, "system": []}
+{"K": 7, "mode": "defect", "L": 420, "obj": 104.99999999999997, "density": 0.24999999999999994, "status": 0, "seconds": 12.07, "system": [[2, 0], [4, 3], [6, 1]]}
+{"K": 7, "mode": "coverage", "L": 420, "obj": -396.00000000000006, "density": -0.942857142857143, "status": 0, "seconds": 1.49, "system": [[2, 0], [3, 0], [4, 1], [5, 3], [6, 1], [7, 3]]}
+{"K": 7, "mode": "excess", "L": 420, "obj": null, "density": null, "status": 2, "seconds": 0.49, "system": []}
+{"K": 8, "mode": "defect", "L": 840, "obj": 104.99999999999943, "density": 0.12499999999999932, "status": 0, "seconds": 46.08, "system": [[2, 0], [4, 3], [8, 1]]}
+{"K": 8, "mode": "coverage", "L": 840, "obj": -816.0000000000009, "density": -0.9714285714285725, "status": 0, "seconds": 13.68, "system": [[2, 0], [3, 0], [4, 3], [5, 2], [6, 1], [7, 0], [8, 1]]}
+{"K": 8, "mode": "excess", "L": 840, "obj": null, "density": null, "status": 2, "seconds": 7.41, "system": []}
+{"K": 9, "mode": "defect", "L": 2520, "obj": 315.0, "density": 0.125, "status": 0, "seconds": 73.98, "system": [[2, 0], [4, 1], [8, 3]]}
+{"K": 9, "mode": "coverage", "L": 2520, "obj": -2472.0, "density": -0.9809523809523809, "status": 0, "seconds": 9.82, "system": [[2, 0], [3, 0], [4, 3], [5, 2], [6, 5], [7, 5], [8, 5], [9, 7]]}
+{"K": 9, "mode": "excess", "L": 2520, "obj": null, "density": null, "status": 2, "seconds": 20.03, "system": []}
+{"K": 10, "mode": "defect", "L": 2520, "obj": 314.9999999999995, "density": 0.12499999999999979, "status": 0, "seconds": 197.98, "system": [[2, 0], [4, 1], [8, 3]]}
+{"K": 10, "mode": "coverage", "L": 2520, "obj": -2483.999999999999, "density": -0.9857142857142853, "status": 0, "seconds": 20.89, "system": [[2, 0], [3, 0], [4, 1], [5, 2], [6, 1], [7, 2], [8, 3], [9, 5], [10, 5]]}
+{"K": 10, "mode": "excess", "L": 2520, "obj": null, "density": null, "status": 2, "seconds": 37.0, "system": []}
+{"K": 11, "mode": "coverage", "L": 27720, "obj": -27360.0, "density": -0.987012987012987, "status": 1, "seconds": 600.62, "system": [[2, 0], [3, 0], [4, 3], [5, 4], [6, 1], [7, 2], [8, 5], [9, 2], [10, 1], [11, 10]]}
+{"K": 11, "mode": "excess", "L": 27720, "obj": null, "density": null, "status": 2, "seconds": 68.74, "system": []}
+{"K": 12, "mode": "excess", "L": 27720, "obj": 36959.99999995713, "density": 1.3333333333317867, "status": 0, "seconds": 173.81, "system": [[2, 0], [3, 0], [4, 1], [6, 5], [12, 7]]}
